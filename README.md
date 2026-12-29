@@ -226,6 +226,14 @@
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 &nbsp;
+<a href="https://hridayesh.debstudio.in">
+  <img src="https://img.shields.io/badge/Portfolio-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=black"/>
+</a>
+&nbsp;
+<a href="https://hridayesh.debstudio.in/blog">
+  <img src="https://img.shields.io/badge/Blog-8B5CF6?style=for-the-badge&logo=hashnode&logoColor=white"/>
+</a>
+&nbsp;
 <a href="https://github.com/Hridayesh68">
   <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
